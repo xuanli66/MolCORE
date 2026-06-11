@@ -1,0 +1,44 @@
+# Python cache artifacts
+__pycache__/
+*.py[cod]
+
+# Local IDE state
+.DS_Store
+
+# Training checkpoints and experiment outputs
+ckpt/
+results/
+logs/plot_logs/
+logs/train_logs/
+*.out
+
+# Local experiment databases
+optuna_*.db
+*.zip
+*.bak
+*.bak_*
+
+# Generated visualization and analysis artifacts kept under experiments/
+experiments/**/*.png
+experiments/**/*.pdf
+experiments/**/*.npz
+experiments/**/*_summary.txt
+experiments/**/*_curve.txt
+experiments/**/*_curve.csv
+experiments/**/*_points.csv
+experiments/**/__pycache__/
+
+# Generated feature matrices under data/
+data/*/features/atompair.npy
+data/*/features/daylight.npy
+data/*/features/ecfp_05.npy
+data/*/features/ecfp_10.npy
+data/*/features/ecfp_entropy.npy
+data/*/features/ecfp_entropy_045.npy
+data/*/features/ecfp_entropy_min0.001.npy
+data/*/features/ecfp_entropy_min0.001_test_entropy.npy
+data/*/features/ecfp_entropy_min0.001_test_nonconst.npy
+data/*/features/ecfp_nan.npy
+data/*/features/ecfp_nonconst.npy
+data/*/features/morgan.npy
+data/*/features/topo.npy
